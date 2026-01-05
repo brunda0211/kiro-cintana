@@ -1,0 +1,4 @@
+pytest==7.4.3
+hypothesis==6.92.1
+simple-salesforce==1.12.6
+requests==2.31.0
